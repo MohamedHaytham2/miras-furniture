@@ -1,4 +1,4 @@
-# Miras — Furniture & Interiors
+# Nawa — Furniture & Interiors
 
 A one-page store landing site for a home-furniture and interiors brand: slim navigation,
 a hero, a filterable trending-products grid, a craft story, a limited-time offer band with a
@@ -50,6 +50,6 @@ python3 -m http.server 8000
 ## Notes
 
 - Product photography and the workshop image are AI-generated for this demo; the location map is an
-  illustration drawn in SVG, not a real place.
-- Store details (address, phone, email, prices) are sample content for the demo and name no city.
+  illustration drawn in SVG, not a real place. The site carries no address, no email and no social links.
+- Store details are placeholders: the phone reads 0100 000 0000, there is no street address, email or social account, and the prices are sample content.
 - Responsive from 360 px up; no horizontal scroll; forms validate and confirm inline.

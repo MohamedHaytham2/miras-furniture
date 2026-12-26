@@ -1,4 +1,4 @@
-/* Miras — interactions */
+/* Nawa — interactions */
 (() => {
   "use strict";
 
@@ -252,7 +252,7 @@
       note.classList.remove("is-err");
       note.textContent = "You're on the list — a welcome note is on its way.";
       input.value = "";
-      toast("Subscribed. Welcome to Miras.");
+      toast("Subscribed. Welcome to Nawa.");
     });
   });
 
